@@ -1,0 +1,5 @@
+#!/bin/bash
+# 微信小程序快速启动别名
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+exec "$SCRIPT_DIR/launch_wechat_miniprogram.sh" "$@"
